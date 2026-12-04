@@ -6,7 +6,7 @@ The agent classifies real breast-cancer cases with four tools, looks at signals 
 
 This is a class-sized project. It is **not** a reinforcement-learning or language-model agent, and the results are not clinical evidence. See [Limitations](#limitations).
 
-## Data (real, not synthetic)
+## Data 
 
 Breast Cancer Wisconsin (Diagnostic): 569 real cases (212 malignant, 357 benign) with 30 features computed from digitised images of fine-needle aspirates (Street, Wolberg & Mangasarian, 1993; UCI Machine Learning Repository). scikit-learn ships a copy, so nothing is downloaded. The features are tabular; the project does not use image pixels.
 
