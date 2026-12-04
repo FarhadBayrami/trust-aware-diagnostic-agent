@@ -1,0 +1,13 @@
+setting,policy,coverage,coverage_sd,selective_risk,selective_risk_sd,errors_accepted,n_abstain,primary_errors,primary_errors_abstained
+iid,accept_all,1.0,0.0,0.0243,0.0132,2.7667,0.0,2.7667,0.0
+iid,confidence_threshold,0.9673,0.0392,0.0152,0.0125,1.7,3.7333,2.7667,1.0667
+iid,conformal,0.9614,0.028,0.013,0.0111,1.4333,4.4,2.7667,1.3333
+iid,agent_rules,0.9795,0.023,0.0178,0.0124,2.0,2.3333,2.7667,0.7667
+shift_texture,accept_all,1.0,0.0,0.0532,0.0077,12.1333,0.0,12.1333,0.0
+shift_texture,confidence_threshold,0.9412,0.0476,0.0344,0.0141,7.5,13.4,12.1333,4.6333
+shift_texture,conformal,0.9513,0.0356,0.0366,0.0124,8.0333,11.1,12.1333,4.1
+shift_texture,agent_rules,0.9361,0.0731,0.0339,0.0156,7.4,14.5667,12.1333,4.2333
+shift_radius,accept_all,1.0,0.0,0.055,0.0131,12.5333,0.0,12.5333,0.0
+shift_radius,confidence_threshold,0.883,0.0601,0.0193,0.0144,4.0333,26.6667,12.5333,8.5
+shift_radius,conformal,0.8949,0.0593,0.0242,0.0214,5.1667,23.9667,12.5333,7.3667
+shift_radius,agent_rules,0.7618,0.2678,0.0249,0.0203,4.5,54.3,12.5333,7.9667
